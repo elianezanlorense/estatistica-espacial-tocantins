@@ -1,0 +1,8 @@
+# Só o código: notebooks Python e dependências
+*
+!.gitignore
+!*.ipynb
+!pyproject.toml
+!uv.lock
+!README.md
+Untitled-1.ipynb
